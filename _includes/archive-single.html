@@ -67,17 +67,19 @@
         {% endif %}
       </p>
 
-      {% if post.journalurl or post.arxivurl %}
-        <p>
-          {% if post.journalurl %}
-            [<a href="{{ post.journalurl }}" target="_blank" rel="noopener">Journal</a>]
-          {% endif %}
-
-          {% if post.arxivurl %}
-            [<a href="{{ post.arxivurl }}" target="_blank" rel="noopener">arXiv</a>]
-          {% endif %}
-        </p>
-      {% endif %}
+    {% if post.journalurl or post.arxivurl or post.alphaxivurl %}
+      <p>
+    {% if post.journalurl %}
+      [<a href="{{ post.journalurl }}" target="_blank" rel="noopener">Journal</a>]
+    {% endif %}
+    {% if post.arxivurl %}
+      [<a href="{{ post.arxivurl }}" target="_blank" rel="noopener">arXiv</a>]
+    {% endif %}
+    {% if post.alphaxivurl %}
+      [<a href="{{ post.alphaxivurl }}" target="_blank" rel="noopener">alphaXiv</a>]
+    {% endif %}
+      </p>
+    {% endif %}
 
 
     {% elsif post.collection == 'teaching' %}
