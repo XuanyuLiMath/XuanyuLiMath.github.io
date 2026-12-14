@@ -92,6 +92,8 @@ publication_category:
     title: 'Journal Articles'    
   conferences:
     title: 'Conference Papers'
+  ai:
+    title: 'AI Generated Notes'
 
 
 # Site Settings
