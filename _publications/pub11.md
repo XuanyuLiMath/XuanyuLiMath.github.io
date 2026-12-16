@@ -6,5 +6,5 @@ permalink: /publication/regularity-min-max
 authors: "Xuanyu Li and Xin Zhou"
 date: 2026-12-16
 venue: "Preprint"
-paperurl: "/files/regularity%20of%202-d%20min-max%20surfaces%20in%204d.pdf"
+paperurl: "https://github.com/XuanyuLiMath/regularity-of-2-d-min-max-surface/blob/main/full-proof.pdf"
 ---
