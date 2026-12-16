@@ -67,7 +67,7 @@
         {% endif %}
       </p>
 
-    {% if post.journalurl or post.arxivurl or post.alphaxivurl %}
+    {% if post.journalurl or post.arxivurl or post.alphaxivurl or post.paperurl %}
       <p>
     {% if post.journalurl %}
       [<a href="{{ post.journalurl }}" target="_blank" rel="noopener">Journal</a>]
@@ -77,6 +77,9 @@
     {% endif %}
     {% if post.alphaxivurl %}
       [<a href="{{ post.alphaxivurl }}" target="_blank" rel="noopener">alphaXiv</a>]
+    {% endif %}
+      {% if post.paperurl %}
+      [<a href="{{ post.paperurl }}" target="_blank" rel="noopener">PDF</a>]
     {% endif %}
       </p>
     {% endif %}
