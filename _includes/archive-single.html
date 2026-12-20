@@ -67,22 +67,29 @@
         {% endif %}
       </p>
 
-    {% if post.journalurl or post.arxivurl or post.alphaxivurl or post.paperurl %}
-    <p>
-      {% if post.journalurl %}
+{% if post.journalurl or post.arxivurl or post.alphaxivurl or post.paperurl or post.links %}
+  <p>
+    {% if post.journalurl %}
       [<a href="{{ post.journalurl }}" target="_blank" rel="noopener">{{ post.journalname | default: "Journal" }}</a>]
-      {% endif %}
-      {% if post.arxivurl %}
-        [<a href="{{ post.arxivurl }}" target="_blank" rel="noopener">{{ post.arxivname | default: "arXiv" }}</a>]
-      {% endif %}
-      {% if post.alphaxivurl %}
-        [<a href="{{ post.alphaxivurl }}" target="_blank" rel="noopener">{{ post.alphaxivname | default: "alphaXiv" }}</a>]
-      {% endif %}
-      {% if post.paperurl %}
-        [<a href="{{ post.paperurl }}" target="_blank" rel="noopener">{{ post.papername | default: "PDF" }}</a>]
-      {% endif %}
-    </p>
     {% endif %}
+
+    {% if post.arxivurl %}
+      [<a href="{{ post.arxivurl }}" target="_blank" rel="noopener">{{ post.arxivname | default: "arXiv" }}</a>]
+    {% endif %}
+
+    {% if post.alphaxivurl %}
+      [<a href="{{ post.alphaxivurl }}" target="_blank" rel="noopener">{{ post.alphaxivname | default: "alphaXiv" }}</a>]
+    {% endif %}
+
+    {% if post.paperurl %}
+      [<a href="{{ post.paperurl }}" target="_blank" rel="noopener">{{ post.papername | default: "PDF" }}</a>]
+    {% endif %}
+
+    {% for link in post.links %}
+      [<a href="{{ link.url }}" target="_blank" rel="noopener">{{ link.name }}</a>]
+    {% endfor %}
+  </p>
+{% endif %}
 
 
     {% elsif post.collection == 'teaching' %}
