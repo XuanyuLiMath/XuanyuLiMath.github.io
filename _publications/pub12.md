@@ -2,7 +2,7 @@
 title: "Discreteness of Energy Spectrum in Analytic Manifolds"
 collection: publications
 category: ai
-date: 2026-12-13
+date: 2026-12-21
 venue: Preprint
 authors: "Xuanyu Li"
 journalurl: 
