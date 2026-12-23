@@ -1,5 +1,5 @@
 ---
-title: "Discreteness of Energy Spectrum in Analytic Manifolds"
+title: "Discreteness of energy spectrum in analytic manifolds"
 collection: publications
 category: ai
 date: 2026-12-21
