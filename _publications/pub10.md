@@ -1,5 +1,5 @@
 ---
-title: "Classification of Sphere-Valued Stable Tangent Maps in Critical Dimensions"
+title: "Classification of sphere-valued stable tangent maps in critical dimensions"
 collection: publications
 category: ai
 date: 2026-12-13
