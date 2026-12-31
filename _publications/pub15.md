@@ -2,7 +2,7 @@
 title: "Sharp lower bound of Willmore energy for oriented immersions in round spheres via min-max"
 collection: publications
 category: ai
-date: 2026-12-23
+date: 2026-12-31
 venue: Preprint
 authors: "Xuanyu Li"
 journalurl: 
